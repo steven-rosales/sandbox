@@ -7,11 +7,8 @@ authors = [
     { name = "steven", email = "yoascending@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
-
-[project.scripts]
-marketing-engine = "marketing_engine:main"
-
-[build-system]
-requires = ["uv_build>=0.13.13,<0.14.0"]
-build-backend = "uv_build"
+dependencies = [
+    "duckdb==2.0.1",
+    "psycopg==3.3.9",
+    "psycopg-binary==3.3.9",
+]
